@@ -1,34 +1,20 @@
 //Clase: VMedicamentos
-//Responsabilidad: Acceder y visualizar los datos de los medicamentos.
+//Responsabilidad: Visualizar los datos del inventario.
 //Colaboración: Medicamentos.h
-/*
+
 #include <iostream>
 #include "Inventario.h"
 
-#ifndef MEDICAMENTO_H
-#define MEDICAMENTO_H
+#ifndef VMEDICAMENTOS_H
+#define VMEDICAMENTOS_H
 
 using namespace std;
-class Medicamento {
+class VMedicamentos {
     private:
-        int id;
-        string nombre;
-        string formaPresentacion;
-        int cantidadDisponible;
-        double costoCompra;
-        double precioVenta;
-    
+        vector Medicamento<MedicamentosFarmacia>;
     public:
-        Medicamento();
-        Medicamento(int auxId, string auxNombre, string auxFormaPresentacion, int auxCantidadDisponible, double auxCostoCompra, double auxPrecioVenta);
-
-        // Métodos de acceso
-        int getId();
-        string getNombre();
-        string getFormaPresentacion();
-        int getCantidadDisponible();
-        double getCostoCompra();
-        double getPrecioVenta();
+        VMedicamentos();//Método Constructor
+        MostrarMedicamento(Medicamento auxMedicamento);//Con vase al medicamento ingresado muestra la información de el.
 };
 
 #endif //MEDICAMENTO_H

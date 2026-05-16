@@ -1,36 +1,24 @@
 //Clase: MMedicamentos
-//Responsabilidad: 
+//Responsabilidad: Guardar y cargar al archivo txt y mostrar catálogo completo.
 //Colaboración: Inventario.h
-
-/*
 
 #include <iostream>
 #include "Inventario.h"
+#include "Inventario.txt"
 
 #ifndef MMEDICAMENTOS_H
 #define MMEDICAMENTOS_H
 
 using namespace std;
-class Medicamento {
+class MMedicamentos {
     private:
-        int id;
-        string nombre;
-        string formaPresentacion;
-        int cantidadDisponible;
-        double costoCompra;
-        double precioVenta;
-    
+        string nombreArchivo = "Inventario.txt";
+        vector<Medicamento> medicamentosFarmacia;    
     public:
-        Medicamento();
-        Medicamento(int auxId, string auxNombre, string auxFormaPresentacion, int auxCantidadDisponible, double auxCostoCompra, double auxPrecioVenta);
-
-        // Métodos de acceso
-        int getId();
-        string getNombre();
-        string getFormaPresentacion();
-        int getCantidadDisponible();
-        double getCostoCompra();
-        double getPrecioVenta();
+        MMedicamentos();//Método Constructor
+        void guardarArchivo(Medicamentos &auxMedicamentos);//Guarda en Inventario.txt
+        void cargarArchivo();//Carga Inventario.txt
+        void mostrarMedicamentos();//Muestra el catálogo de medicamentos en venta (Incluido los agotados)
 };
 
 #endif //MMEDICAMENTOS_H

@@ -17,17 +17,15 @@ using namespace std;
 
 class Inventario {
     private:
-        //vector Medicamento = vector <int medicamentosFarmacia>;
+        vector Medicamento <medicamentosFarmacia>;
     
     public:
         Inventario();//Método constructor
-        //Inventario(Medicamento& medicamentosFarmacia);
 
-        void inventario();
-        //void setInventario(Medicamento &auxMedicamento);
-        //vector getInventario();
+        void setInventario(Medicamento &auxMedicamento);//
+        vector getInventario();
         void eliminarMedicamento();
-        //void actulizarCantidadMedicamento(Medicamento &auxMedicamento);
+        void actulizarCantidadMedicamento(Medicamento &auxMedicamento);
 };
 
 #endif //INVENTARIO_H
